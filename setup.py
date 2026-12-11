@@ -5,7 +5,7 @@ package_name = 'rpyutils'
 
 setup(
     name=package_name,
-    version='0.8.0',
+    version='0.8.1',
     packages=find_packages(exclude=['test']),
     data_files=[
         ('share/' + package_name, ['package.xml']),
@@ -27,7 +27,7 @@ setup(
     long_description=(
         'This package provides types and functions for common operations '
         'throughout the ROS 2 code base.'),
-    license='Apache License, Version 2.0',
+    license='Apache-2.0',
     extras_require={
         'test': [
             'pytest',
