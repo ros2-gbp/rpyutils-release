@@ -2,12 +2,12 @@
 <?xml-model href="http://download.ros.org/schema/package_format2.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="2">
   <name>rpyutils</name>
-  <version>0.8.0</version>
+  <version>0.8.1</version>
   <description>Package containing various utility types and functions for Python</description>
 
   <maintainer email="dharini@openrobotics.org">Dharini Dutia</maintainer>
 
-  <license>Apache License 2.0</license>
+  <license>Apache-2.0</license>
 
   <author email="jacob@openrobotics.org">Jacob Perron</author>
 
